@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/2026movie/static/css/main.ddbac8de.css",
-    "main.js": "/2026movie/static/js/main.de5c9d77.js",
+    "main.js": "/2026movie/static/js/main.615f4de5.js",
     "index.html": "/2026movie/index.html",
     "main.ddbac8de.css.map": "/2026movie/static/css/main.ddbac8de.css.map",
-    "main.de5c9d77.js.map": "/2026movie/static/js/main.de5c9d77.js.map"
+    "main.615f4de5.js.map": "/2026movie/static/js/main.615f4de5.js.map"
   },
   "entrypoints": [
     "static/css/main.ddbac8de.css",
-    "static/js/main.de5c9d77.js"
+    "static/js/main.615f4de5.js"
   ]
 }

@@ -1,7 +1,7 @@
 {
   "name": "movie",
   "version": "0.1.0",
-  "homepage": "https://jeon9897.github.io/2026movie/",
+  "homepage": "https://jeon9897.github.io/2026movie",
   "private": true,
   "dependencies": {
     "@testing-library/dom": "^10.4.2",
